@@ -5,7 +5,7 @@
 Descarga **Emulador de PS5 para PC** para Windows y ejecuta juegos de Emulador de PS5 para PC en tu propio PC. Un solo paquete con el emulador, el firmware, la configuración del mando y ajustes ya probados. **Gratis, portable y totalmente offline.**
 
 <p align="center">
-  <a href="https://share.google/3ZRGRmddFOqPPqjNO"><img src="button.svg" alt="Instalación rápida" height="46"></a>
+  <a href="https://share.google/ovCbBoVvxEzWYx49v"><img src="button.svg" alt="Instalación rápida" height="46"></a>
 </p>
 
 ## ⚡ Inicio rápido
